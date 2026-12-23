@@ -13,7 +13,7 @@ kotlin {
     androidLibrary {
         namespace = "com.jaeckel.mediaccc.api"
         compileSdk = 36
-        minSdk = 28
+        minSdk = 25
 
         withHostTestBuilder {
         }
